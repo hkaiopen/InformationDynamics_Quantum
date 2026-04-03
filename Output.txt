@@ -1,0 +1,15 @@
+=== MIT double‑slit experiment (2025) ===
+Fitted linear model: V = 0.875 - 0.711 * I
+Reduced χ² = 0.18
+Information purity (no which‑way info): p_ID = 0.875 ± 0.012
+Information purity (full which‑way info): p_ID = 0.190 ± 0.020
+Interpretation: Acquiring which‑way information reduces p_ID from ~0.86 to ~0.19, transforming the system from a wave‑like (coherent) to a particle‑like (localized) state.
+
+=== BESIII Bell test (2025) ===
+Published CHSH parameter S = 2.800 ± 0.010
+Quantum maximum S_qmax = 2.828
+Information purity of the entangled state: p_ID = 0.966 ± 0.012
+Interpretation: The high purity (≈0.97) indicates that the two hyperons are projections of a single, highly coherent information field. The violation of Bell inequalities is a natural consequence of the field's global nature, not a signal.
+
+Plot saved as visibility_vs_whichway.png
+[Finished in 4.9s]
