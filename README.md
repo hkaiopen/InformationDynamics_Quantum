@@ -1,4 +1,4 @@
-# Information Dynamics Inversion for 2025 Quantum Experiments
+# Information Dynamics: From Quantum Mechanics to the Information Superconductor
 
 This repository contains a Python implementation to invert the **Information Dynamics** parameters from two landmark quantum experiments in 2025:
 
@@ -107,10 +107,10 @@ To view a copy of this license, visit https://creativecommons.org/licenses/by-nc
 If you use this code or the results in your own work, please cite the following:
 
 1. **The associated research paper (preprint):**  
-   > Huang, K., Liu, H., Huang, Z., & Qiu, C. (2026). *Information Dynamics as a High-Level Language of Quantum Reality – The Schrödinger Equation as a Compiled Limit and Inversion of 2025 Wave-Particle Duality Experiments*. Zenodo preprint. (DOI to be assigned)
+   > Huang, K., Liu, H., Huang, Z., & Qiu, C. (2026). *Information Dynamics: From Quantum Mechanics to the Information Superconductor – Derivation of the Schrödinger Equation and Inversion of 2025 Quantum Experiments*. Zenodo preprint. (https://doi.org/10.5281/zenodo.19413342)
 
 2. **The software implementation (this repository):**  
-   > Huang, K. (2026). *hkaiopen/InformationDynamics_Quantum: v1.0* (Version v1.0) [Computer software]. Zenodo. (DOI to be assigned)
+   > Huang, K. (2026). *hkaiopen/InformationDynamics_Quantum: v1.0* (Version v1.0) [Computer software]. Zenodo. (https://doi.org/10.5281/zenodo.19403789)
 
 In the acknowledgements section of any publication, please also acknowledge the use of data from the MIT and BESIII collaborations as per their respective policies.
 
